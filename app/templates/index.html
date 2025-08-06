@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Estes são seus contatos</h1><hr><br>
+
+    {% for contatos in contatos %}
+    
+    <h3>Nome: {{ contatos.nome }}</h3>
+    <h3>Telefone: {{ contatos.telefone }}</h3>
+    <hr>
+
+    {% endfor %}
+
+    <a href="{% url 'novo_contato' %}">Adicionar contato</a>
+</body>
+</html>
